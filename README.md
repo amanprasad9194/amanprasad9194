@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋, I'm Aman Prasad
 
-<!--
-**amanprasad9194/amanprasad9194** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Java Full Stack Developer
 
-Here are some ideas to get you started:
+I am a B.Tech student and aspiring Java Full Stack Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have completed a 6-month Full Stack Java Internship.
+I am passionate about learning new technologies and building web applications.
+
+### 🚀 Technical Skills
+
+- Java
+- Core Java
+- OOPs
+- Spring Boot
+- Spring MVC
+- Hibernate / JPA
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- REST API
+- Git & GitHub
+
+### 📚 Currently Learning
+
+- Advanced Java
+- Spring Boot
+- Spring Data JPA
+- Backend Development
+- Full Stack Development
+
+### 💼 Projects
+
+- Bank Management System
+- Student Management System
+
+### 🎓 Education
+
+- B.Tech (2027)
+
+### 🌐 Connect With Me
+
+- GitHub: https://github.com/amanprasad9194
+
+### 🎯 Career Goal
+
+To become a skilled Java Full Stack Developer
+and build professional software applications.
+
+---
+⭐ Thanks for visiting my profile!
